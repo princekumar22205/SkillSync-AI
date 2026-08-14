@@ -15,6 +15,8 @@ SkillSync AI is a full-stack AI-powered interview preparation platform that help
 
 The platform allows users to upload their resume, provide a job description, and receive:
 
+Demo :  http://docker-aws-alb-518954865.ap-south-1.elb.amazonaws.com/login
+
 - 🎯 Resume Match Score
 - 🤖 AI-generated Interview Questions
 - 💡 Personalized Feedback
