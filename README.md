@@ -66,8 +66,7 @@ Demo :  http://docker-aws-alb-518954865.ap-south-1.elb.amazonaws.com/login
 ### ☁️ Deployment
 
 - Dockerized Backend
-- Render Deployment
-- Vercel Frontend
+- AWS deployment(ECS, ECR )
 
 ---
 
