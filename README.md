@@ -37,7 +37,6 @@ Demo :  http://docker-aws-alb-518954865.ap-south-1.elb.amazonaws.com/login
 ### 📄 Resume Management
 
 - Upload Resume (PDF)
-- Cloudinary Integration
 - Resume Storage
 - Resume History
 
@@ -88,7 +87,6 @@ Demo :  http://docker-aws-alb-518954865.ap-south-1.elb.amazonaws.com/login
 - Express.js
 - JWT Authentication
 - Multer
-- Cloudinary
 
 ## Database
 
@@ -104,7 +102,6 @@ Demo :  http://docker-aws-alb-518954865.ap-south-1.elb.amazonaws.com/login
 - Docker
 - GitHub
 - Render
-- Vercel
 
 ---
 
